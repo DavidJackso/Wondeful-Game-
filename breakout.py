@@ -25,7 +25,7 @@ BRICK_TOP_OFFSET = 60
 class BreakoutGame:
     def __init__(self, root: tk.Tk):
         self.root = root
-        self.root.title("Breakout на Tkinter")
+        self.root.title("Arcanoid")
         self.root.resizable(False, False)
 
         self.canvas = tk.Canvas(
